@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Prem Gosavi 👋
 
-<!--
-**prem-gosavi/prem-gosavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+💻 Learning Java, Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☁️ Exploring Cloud Computing and Cyber Security
+
+🚀 Building Projects and improving problem-solving skills.
+
+## Skills
+- Java
+- Data Structures & Algorithms
+- OOP
+- Git & GitHub
+- Cloud Computing
+- Cyber Security
+
+## Current Goals
+- Master DSA
+- Build Projects
+- Get Internship Opportunities
+- Become a Software Engineer
+
+📫 Connect with me on LinkedIn
